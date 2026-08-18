@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Clevin — 18.08.2026</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loader">
+    <div class="loader-ring"></div>
+    <p>Something special is being prepared</p>
+</div>
+
+<canvas id="stars"></canvas>
+<div class="grain"></div>
+
+<!-- ================= SCENE 1 ================= -->
+
+<section class="scene active" id="scene1">
+
+    <div class="moon"></div>
+
+    <div class="hero">
+
+        <p class="eyebrow">18 · 08 · 2026</p>
+
+        <h1>
+            For someone
+            <span>special.</span>
+        </h1>
+
+        <div class="gold-line"></div>
+
+        <p class="sub">
+            I made this little world for you.
+        </p>
+
+        <button onclick="nextScene(2)">
+            Begin
+        </button>
+
+    </div>
+
+    <div class="bottom-note">
+        A birthday story
+    </div>
+
+</section>
+
+
+<!-- ================= SCENE 2 ================= -->
+
+<section class="scene" id="scene2">
+
+    <div class="center">
+
+        <p class="eyebrow">Before the wishes...</p>
+
+        <h2>
+            Some people
+            <br>
+            become important
+            <br>
+            <em>without even trying.</em>
+        </h2>
+
+        <p class="paragraph">
+            They become a thought that stays,
+            a smile that appears for no reason,
+            and a memory you don't want to lose.
+        </p>
+
+        <button onclick="nextScene(3)">
+            Continue
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SCENE 3 ================= -->
+
+<section class="scene" id="scene3">
+
+    <div class="name-screen">
+
+        <p class="eyebrow">And today...</p>
+
+        <div class="name">
+            Clevin
+        </div>
+
+        <div class="gold-line"></div>
+
+        <p>
+            the day belongs to you.
+        </p>
+
+        <button onclick="nextScene(4)">
+            Continue
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SCENE 4 ================= -->
+
+<section class="scene" id="scene4">
+
+    <div class="cake-section">
+
+        <p class="eyebrow">18 August</p>
+
+        <h2>
+            Make a wish.
+        </h2>
+
+        <div class="cake-stage">
+
+            <div class="candle-glow"></div>
+
+            <div class="flame">
+                <div class="flame-inner"></div>
+            </div>
+
+            <div class="candle"></div>
+
+            <div class="cake">
+
+                <div class="cream"></div>
+
+                <div class="cake-top"></div>
+
+                <div class="cake-middle"></div>
+
+                <div class="cake-bottom"></div>
+
+                <div class="plate"></div>
+
+            </div>
+
+        </div>
+
+        <p class="wish">
+            Close your eyes for a second...
+        </p>
+
+        <button id="wishButton">
+            Make a wish
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SCENE 5 ================= -->
+
+<section class="scene" id="scene5">
+
+    <div class="letter-area">
+
+        <p class="eyebrow">Something I wanted to say</p>
+
+        <div class="letter">
+
+            <div class="letter-top">
+                18 AUGUST 2026
+            </div>
+
+            <h2>
+                Dear Clevin,
+            </h2>
+
+            <div id="letterText"></div>
+
+            <div class="signature">
+                With love,
+                <br>
+                <span>♡</span>
+            </div>
+
+        </div>
+
+        <button id="letterButton" class="hidden">
+            There's one more thing
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SCENE 6 ================= -->
+
+<section class="scene" id="scene6">
+
+    <div class="final">
+
+        <div class="orb"></div>
+
+        <div class="heart">
+            ♡
+        </div>
+
+        <p class="eyebrow">
+            One last wish
